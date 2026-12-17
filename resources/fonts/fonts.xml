@@ -1,0 +1,20 @@
+<fonts>
+    <!-- Main screen, sized to the mockup. Printable ASCII, made with tools/bmfont.py
+         from Google Fonts (OFL, see OFL-*.txt) -->
+    <!-- Header: ASCII + hiragana + katakana, 2px letter spacing (bmfont.py kana and tracking options) -->
+    <font id="NotoSansJPBold12" filename="noto_sans_jp_bold_12.fnt" antialias="true"/>
+    <!-- "YOUR MOOD": 1px letter spacing -->
+    <font id="AtkinsonHyperlegibleMono12" filename="atkinson_hyperlegible_mono_regular_12.fnt" antialias="true"/>
+    <!-- Mood label -->
+    <font id="BarlowCondensedBold36" filename="barlow_condensed_bold_36.fnt" antialias="true"/>
+    <!-- Settings: title, card titles and Back, small text -->
+    <font id="InterBold32" filename="inter_bold_32.fnt" antialias="true"/>
+    <font id="InterSemiBold20" filename="inter_semibold_20.fnt" antialias="true"/>
+    <font id="InterRegular15" filename="inter_regular_15.fnt" antialias="true"/>
+    <!-- History screen numbers -->
+    <font id="BarlowCondensedBold31" filename="barlow_condensed_bold_31.fnt" antialias="true"/>
+    <!-- Score -->
+    <font id="BarlowCondensedBlackItalic49" filename="barlow_condensed_black_italic_49.fnt" antialias="true"/>
+    <!-- "/ 76" and "Stress Limit" -->
+    <font id="BarlowCondensedMedium15" filename="barlow_condensed_medium_15.fnt" antialias="true"/>
+</fonts>

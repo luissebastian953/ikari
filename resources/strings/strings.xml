@@ -1,0 +1,60 @@
+<strings>
+    <string id="AppName">Ikari</string>
+    <!-- Drawn with the NotoSansJPBold12 font: keep it to ASCII, hiragana and katakana -->
+    <string id="HeaderTitle">イ カ リ</string>
+    <string id="YourMood">YOUR MOOD</string>
+
+    <string id="Enraged">Enraged</string>
+    <string id="Irritated">Irritated</string>
+    <string id="Normal">Normal</string>
+    <string id="Resting">Resting</string>
+    <string id="Unknown">Unknown</string>
+
+    <!-- Shown right of the score. $1$ is the alert threshold -->
+    <string id="Limit">/ $1$</string>
+    <string id="StressLimit">Stress Limit</string>
+    <string id="NoData">No recent data</string>
+
+    <!-- History screen -->
+    <string id="HistoryTitle">LAST 24 HOURS</string>
+    <string id="MoodsTitle">TIME IN EACH MOOD</string>
+    <string id="Average">Average</string>
+    <string id="Peak">Peak</string>
+    <!-- How many times stress rose to the alert threshold -->
+    <string id="Crossings">Crossings</string>
+    <!-- $1$ hours, $2$ minutes -->
+    <string id="DurationFormat">$1$h $2$m</string>
+    <!-- $1$ is a duration: the time covered by readings -->
+    <string id="Measured">Measured $1$</string>
+
+    <!-- Settings screen -->
+    <string id="Settings">Settings</string>
+    <string id="SettingsSubtitle">Make space for your mood.</string>
+    <!-- The background stress check, which alerts while Ikari is closed -->
+    <string id="Reminders">Reminders</string>
+    <string id="RemindersHint">A gentle check-in</string>
+    <string id="RemindersOn">Reminders are on</string>
+    <string id="RemindersOff">Reminders are off</string>
+    <string id="Vibration">Vibration</string>
+    <string id="VibrationHint">Buzz on high stress</string>
+    <string id="AlertThreshold">Alert threshold</string>
+    <!-- Below the alert threshold card; its value is the score from which Ikari alerts -->
+    <string id="ThresholdHint">Alerts from this score</string>
+    <string id="Back">Back</string>
+
+    <!-- Still used by the template layout.xml / menu.xml (ikariView, ikariDelegate) -->
+    <string id="prompt">Click the menu button</string>
+    <string id="menu_label_1">Item 1</string>
+    <string id="menu_label_2">Item 2</string>
+
+    <!-- Tapping -->
+    <string id="TapToDismiss">TAP TO DISMISS</string>
+
+    <!-- Notification sent by the background service. $1$ is the stress score -->
+    <string id="NotificationTitle" scope="background">IKARI</string>
+    <string id="NotificationSubtitle" scope="background">High stress detected</string>
+    <string id="NotificationBody" scope="background">Stress level: $1$. Take a moment to relax.</string>
+    <string id="NotificationDismiss" scope="background">Dismiss</string>
+    <!-- Keep in step with Constants.SNOOZE_DURATION_SECONDS -->
+    <string id="NotificationSnooze" scope="background">Snooze 1h</string>
+</strings>

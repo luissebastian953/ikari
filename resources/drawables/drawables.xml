@@ -1,0 +1,14 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon.svg" dithering="none" />
+
+    <!-- Mood icons, fitted to MoodIndicator's 150 px box (MainView) by tools/icons.py from the full-size
+         icons/*.png. After replacing an icon, run: python3 tools/icons.py
+         Full color without dithering keeps smooth edges; the glitch (MoodIndicator) also needs full color. -->
+    <bitmap id="EnragedIcon" filename="icons/sized/enraged.png" automaticPalette="false" dithering="none" packingFormat="png" />
+
+    <bitmap id="IrritatedIcon" filename="icons/sized/irritated.png" automaticPalette="false" dithering="none" packingFormat="png" />
+
+    <bitmap id="NormalIcon" filename="icons/sized/normal.png" automaticPalette="false" dithering="none" packingFormat="png" />
+
+    <bitmap id="RestingIcon" filename="icons/sized/resting.png" automaticPalette="false" dithering="none" packingFormat="png" />
+</drawables>

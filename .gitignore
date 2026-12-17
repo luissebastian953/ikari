@@ -1,0 +1,18 @@
+# Build output
+bin/
+gen/
+*.prg
+*.prg.debug.xml
+*.iq
+
+# Connect IQ signing key: never commit it
+developer_key*
+*.der
+*.pem
+
+# Python tools
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store

@@ -1,0 +1,41 @@
+<strings>
+    <string id="AppName">イカリ</string>
+    <string id="YourMood">今の気分</string>
+
+    <string id="Enraged">激怒</string>
+    <string id="Irritated">イライラ</string>
+    <string id="Normal">平常</string>
+    <string id="Resting">休息中</string>
+    <string id="Unknown">不明</string>
+
+    <string id="StressLimit">ストレス上限</string>
+    <string id="NoData">最近のデータなし</string>
+
+    <string id="HistoryTitle">過去24時間</string>
+    <string id="MoodsTitle">気分ごとの時間</string>
+    <string id="Average">平均</string>
+    <string id="Peak">最高</string>
+    <string id="Crossings">超過回数</string>
+    <string id="DurationFormat">$1$時間$2$分</string>
+    <string id="Measured">計測 $1$</string>
+
+    <string id="Settings">設定</string>
+    <string id="SettingsSubtitle">気持ちに、ひと息。</string>
+    <string id="Reminders">リマインダー</string>
+    <string id="RemindersHint">そっとお知らせ</string>
+    <string id="RemindersOn">リマインダーはオン</string>
+    <string id="RemindersOff">リマインダーはオフ</string>
+    <string id="Vibration">振動</string>
+    <string id="VibrationHint">高ストレスで振動</string>
+    <string id="AlertThreshold">アラートのしきい値</string>
+    <string id="ThresholdHint">このスコアから通知</string>
+    <string id="Back">戻る</string>
+
+    <string id="TapToDismiss">タップして閉じる</string>
+
+    <string id="NotificationTitle" scope="background">イカリ</string>
+    <string id="NotificationSubtitle" scope="background">高いストレスを検出</string>
+    <string id="NotificationBody" scope="background">ストレスレベル: $1$。少し休みましょう。</string>
+    <string id="NotificationDismiss" scope="background">閉じる</string>
+    <string id="NotificationSnooze" scope="background">1時間スヌーズ</string>
+</strings>
